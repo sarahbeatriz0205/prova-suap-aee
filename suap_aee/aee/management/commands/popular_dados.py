@@ -1,6 +1,7 @@
 from datetime import date
 from django.core.management.base import BaseCommand
 from django.utils import timezone
+import os
 from aee.models import (
     Usuario,
     Necessidade,
@@ -12,7 +13,6 @@ from aee.models import (
 from aee.enum import StatusEnum
 
 os.environ.setdefault("DJANGO_SETTINGS_MODULE", "suap_aee.settings")
-django.setup()
 
 class Command(BaseCommand):
     help = "Popula o banco de dados com registros iniciais para o sistema AEE."
